@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+    <section>
+        <h2 class="title">مهاراتي التقنية</h2>
+        <div class="skills-grid">
+            <div class="skill-box">
+                <h4>Discord Moderator</h4>
+                <p>إدارة المجتمعات، تنظيم القوانين، والتعامل مع المخالفات.</p>
+            </div>
+            <div class="skill-box">
+                <h4>Graphic Design</h4>
+                <p>تصميم الشعارات، البنرات، والهويات البصرية.</p>
+            </div>
+            <div class="skill-box">
+                <h4>Python (Kivy)</h4>
+                <p>تطوير تطبيقات الموبايل باستخدام بايثون.</p>
+            </div>
+            <div class="skill-box">
+                <h4>Web Development</h4>
+                <p>بناء المواقع باستخدام HTML, CSS, JavaScript.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="title">الألعاب المفضلة</h2>
+        <div class="grid-container">
+            <div class="card" onclick="showPage('minecraft')">
+                <h3>Minecraft</h3>
+                <p>الإبداع وبناء العوالم الخاصة.</p>
+            </div>
+            <div class="card" onclick="showPage('detroit')">
+                <h3>Detroit</h3>
+                <p>التعريب والقصص التفاعلية.</p>
+            </div>
+            <div class="card" onclick="showPage('rdr2')">
+                <h3>RDR 2</h3>
+                <p>الواقعية واستكشاف العالم المفتوح.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="title">تواصل معي</h2>
+        <form>
+            <input type="text" placeholder="الاسم">
+            <input type="email" placeholder="البريد الإلكتروني">
+            <textarea rows="5" placeholder="رسالتك..."></textarea>
+            <button type="submit">إرسال</button>
+        </form>
+    </section>
+</div>
+
+<div id="minecraft" class="page">
+    <button class="back-btn" onclick="hidePage()">← رجوع</button>
+    <h1>Minecraft</h1>
+    <p class="muted">لعبتي المفضلة للإبداع وبناء العوالم الخاصة.</p>
+</div>
+
+<div id="detroit" class="page">
+    <button class="back-btn" onclick="hidePage()">← رجوع</button>
+    <h1>Detroit: Become Human</h1>
+    <p class="muted">مهتم بترجمة الألعاب وتعديل ملفات اللغة لخدمة المجتمع العربي.</p>
+</div>
+
+<div class="music-player">
+    <iframe src="https://open.spotify.com/embed/track/3rw3s0eh5o2rAz1KBMXCGt" width="100%" height="80"></iframe>
+</div>
+
+<button id="topBtn">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>

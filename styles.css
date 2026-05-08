@@ -1,0 +1,94 @@
+:root {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 15px;
+}
+
+.skill-box {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--glass);
+    border: 1px solid var(--border);
+    padding: 35px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.4s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: rgba(255,255,255,0.1);
+}
+
+.page {
+    display: none;
+    padding: 150px 10%;
+    text-align: center;
+}
+
+.back-btn {
+    background: white;
+    color: black;
+    padding: 10px 30px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #111;
+    color: white;
+}
+
+button[type="submit"] {
+    background: white;
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+}
+
+.music-player {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 300px;
+}
+
+#topBtn {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    display: none;
+}
+
+.muted { color: var(--text-muted); margin-top: 20px; }
